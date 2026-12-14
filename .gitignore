@@ -1,0 +1,8 @@
+*.tar.gz
+*.deb
+*.log
+*.bak
+*.bak.*
+.DS_Store
+macos-desktop-pack/
+release-body.md
