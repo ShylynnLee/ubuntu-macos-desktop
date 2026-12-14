@@ -92,7 +92,6 @@ Bundled third-party components remain under their own licenses (see [THIRD-PARTY
 ├── images/            # screenshots used by the README
 ├── LICENSE            # MIT (covers this repo's scripts and docs only)
 ├── THIRD-PARTY.md     # bundled components and their licenses
-├── publish.sh         # one-shot publisher: create repo + push + release
 └── scripts/
     ├── install.sh     # extracted from the pack
     └── uninstall.sh

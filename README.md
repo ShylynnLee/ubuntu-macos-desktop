@@ -101,7 +101,6 @@ cd macos-desktop-pack
 ├── images/            # README 截图 / screenshots
 ├── LICENSE            # MIT（仅覆盖本仓库脚本与文档）
 ├── THIRD-PARTY.md     # 第三方组件与许可
-├── publish.sh         # 一键建仓 + 推送 + 发 Release
 └── scripts/
     ├── install.sh     # 从 tar.gz 提取
     └── uninstall.sh
