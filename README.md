@@ -12,6 +12,10 @@ One command turns Ubuntu 24.04 GNOME into a macOS-style desktop — frosted glas
 
 ### 效果
 
+![主界面：Ubuntu 24.04 GNOME 的 macOS 风格桌面](images/main-interface.png)
+
+> 主界面实拍（Ubuntu 24.04 + GNOME 46，X11，1872×1046）：透明毛玻璃顶栏与左上角 Apple 风格 Logo、底部居中 Dock、WhiteSur 壁纸图标主题、左侧桌面文件夹图标。
+
 | 外观项 | 效果 |
 | --- | --- |
 | 窗口 | 14px 圆角，macOS 风格投影与描边 |
@@ -94,6 +98,10 @@ cd macos-desktop-pack
 
 ### What you get
 
+![Main desktop: macOS-style desktop on Ubuntu 24.04 GNOME](images/main-interface.png)
+
+> Real screenshot of the main desktop (Ubuntu 24.04 + GNOME 46, X11, 1872×1046): frosted-glass top bar with Apple-style logo, bottom-centered Dock, WhiteSur wallpaper and icon theme, desktop folder icons on the left.
+
 | Item | Result |
 | --- | --- |
 | Windows | 14px rounded corners with macOS-style shadow and border |
@@ -168,6 +176,7 @@ Bundled third-party components remain under their own licenses (see [THIRD-PARTY
 ```
 .
 ├── README.md          # 本文件 / this file
+├── images/            # README 截图 / screenshots
 ├── LICENSE            # MIT（仅覆盖本仓库脚本与文档 / covers repo code only）
 ├── THIRD-PARTY.md     # 第三方组件与许可 / bundled components
 ├── publish.sh         # 一键建仓 + 推送 + 发 Release / one-shot publisher
